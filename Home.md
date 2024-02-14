@@ -1,1 +1,1 @@
-These are just draft notes to myself.
+These are just draft notes to myself of stuff that eventually should be officially proposed.
