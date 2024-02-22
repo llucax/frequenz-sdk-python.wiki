@@ -11,3 +11,9 @@
 * Because of the above, client repos should re-export wrappers in the `frequenz-client-common-python` and `frequenz-client-base-python` repos when appropriate, they should never require the user to declare the dependency of `frequenz-client-common-python` or `frequenz-client-base-python` manually, or to import stuff from `frequenz.client.common` or `frequenz.client.base` directly.
 
 * The functions to convert from/to protobuf to a wrapper should not be part of the wrapper classes, as we don't want to expose the protobuf internals to the users, instead they should be free functions in a separate module, following the pattern `<module>_proto.py`
+
+<!-- Draft
+
+Decouple API client wrappers from protobuf (almost) completely (I would probably still offer a hidden _raw item with the original message, but not sure, as when there is no 1-1 mapping it could be difficult, maybe if anybody needs it they should just use the raw grpc client)
+
+-->
